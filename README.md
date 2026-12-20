@@ -31,3 +31,17 @@ Psychology, behavioral science, research methodology and evidence-based scientif
 I am interested in mentored research and focused collaborations where an external user can reproduce a concrete result.
 
 Updated 2026-11-26. Publication, independent use, scientific validation and revenue are tracked separately.
+
+<!-- cybermortem:start -->
+## CYBERMORTEM Â· v8.9.0
+
+A browser cyberpunk survival game exploring focused play through five neon districts.
+
+- Fifteen-minute district runs with character-specific introductions and animated completion reports.
+- Local personal bests, medal shelves and exploration scoring.
+- Rare sanctuary blooms and friendly drone support with elemental effects.
+
+[Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) Â· [Public showcase](https://github.com/ImanCognitiveArch/cybermortem-showcase)
+
+The source and detailed collectible design remain private.
+<!-- cybermortem:end -->
