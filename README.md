@@ -1,5 +1,5 @@
 # Iman Khorami
-### Psychology undergraduate · research collaborator · software builder
+### Clinical Psychology Student · research collaborator · software builder
 
 I build tools at the intersection of psychology, human–AI interaction and inspectable software.
 The shared question is practical: **how can a useful system keep human choice, missing evidence and responsibility visible?**
